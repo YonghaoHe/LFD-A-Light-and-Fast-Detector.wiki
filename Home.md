@@ -18,6 +18,6 @@ In this wiki, we deliver the following main points:
 
 ***
 
-LFD is not just an object detection method, it is a way to deeply understand the detection and know how to devise a desired model for real-world applications. We hope that you can get more than you want here!
+LFD is not just an object detection method, **it is a way to deeply understand the detection and know how to devise a desired model for real-world applications**. We hope that you can get more than you want here!
 
 
