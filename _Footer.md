@@ -1,1 +1,1 @@
-ChasingTech
+ChasingTech Inc.
