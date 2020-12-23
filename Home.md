@@ -1,4 +1,4 @@
-# Welcome to the LFD wiki!
+# Welcome to LFD wiki!
 
 LFD is an One-Stage Anchor-Free Multi-Class detector for generic purpose. LFFD, LFD's previous version, has been proved to be highly practical for many applications and is popular among developers. Inspired by the success of LFFD, we release LFD with many new features:
 * implemented using PyTorch
