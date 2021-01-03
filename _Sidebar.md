@@ -1,3 +1,5 @@
-## Home
+## LFD wiki
 
-## Framework
+* [Home](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki)
+
+* [Framework](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/framework)
