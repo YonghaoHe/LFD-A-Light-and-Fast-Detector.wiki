@@ -1,1 +1,1 @@
-ChasingTech Inc.
+[ChasingTech Inc.](http://www.chasingtech.com.cn)
