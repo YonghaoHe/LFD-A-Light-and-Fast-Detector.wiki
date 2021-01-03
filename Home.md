@@ -1,12 +1,12 @@
 # Welcome to LFD wiki!
 
 LFD is an One-Stage Anchor-Free Multi-Class detector for generic purpose. LFFD, LFD's previous version, has been proved to be highly practical for many applications and is popular among developers. Inspired by the success of LFFD, we release LFD with many new features:
-* implemented using PyTorch
-* support multi-class detection
+* implemented using PyTorch (vs MXNet for LFFD)
+* support multi-class detection (vs single-class for LFFD)
 * faster training speed & higher precision & lower inference latency
-* easy to create network structures
-* many losses are involved
-* a better framework for re-development
+* easy to create diverse network structures
+* many losses are supported
+* a flexible framework for easy re-development
 * long-term support
 
 ***
@@ -14,7 +14,8 @@ LFD is an One-Stage Anchor-Free Multi-Class detector for generic purpose. LFFD, 
 In this wiki, we deliver the following main points:
 * framework design
 * details of LFD
-* how to apply LFD successfully 
+* how to apply LFD to practical applications
+* take-home messages for designing an One-Stage Anchor-Free detector
 
 ***
 
