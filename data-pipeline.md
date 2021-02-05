@@ -42,4 +42,10 @@ A dataset sampler decides the order of each sample sent to the training precess.
 A region sampler determines which part of the image is cropped for use. This operation will make great impact on data distribution, and a appropriate region sampler can boost the performance evidently. Someone may interpret region samplers as a way of data augmentation. That's right. Here, we combine region samplers together with dataset samplers for building a more logical data pipeline. We have implemented some [region samplers](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/data_pipeline/sampler/region_sampler.py) for your reference. In most cases, `RandomBBoxCropRegionSampler` is enough. Of cause, you can write your own region samplers.
 
 ## Augmentation
-We purely rely on [`albumentation`](https://albumentations.ai/)
+We purely rely on [`albumentation`](https://albumentations.ai/) for data augmentation. In our [code](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/data_pipeline/augmentation/augmentation_pipeline.py), some easy augmentations are employed like horizon flip and image norm. Composing theses augmentation operators to form your augmentation pipeline. Here, we only provide two pipelines: coco train/val pipelines and widerface train/val pipelines. In [TT100K_augmentation_pipeline.py](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/TT100K_train/TT100K_augmentation_pipeline.py), we create an augmentation pipeline for TT100K in a independent .py file, and it is also an example for you to learn how to write your own augmentation pipeline. 
+
+## Data Loader
+We implement a multi-threading [data loader](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/data_pipeline/data_loader/data_loader.py) for fast batch producing. (In fact, we tried multi-process and found it's slower than multi-threading) The data loader combines all above modules to prepare data batches. The `num_workers` must be set to a proper value, say 4-10, according to the max number of physical cpu cores.
+
+## Tips
+* you can put any information that you need in the whole training process into sample objects by adding key-value pairs. Also be aware that Sample has some reserved keys.
