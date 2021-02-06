@@ -4,4 +4,4 @@
 
 **[Framework](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/framework)**
   * [data pipeline](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/data-pipeline)
-  * model
+  * [model](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/model)
