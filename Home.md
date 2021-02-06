@@ -8,6 +8,7 @@ LFD is an One-Stage Anchor-Free Multi-Class detector for generic purpose. LFFD, 
 * a flexible framework for easy re-development
 * long-term support
 
+In the future, we hope LFD can be as popular as YOLO series.
 ***
 
 In this wiki, we deliver the following main content:
