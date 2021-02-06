@@ -7,3 +7,9 @@
   * [model](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/model)
   * [execution&evaluation](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/execution-&-evaluation)
   * [deployment](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/deployment)
+
+**[LFD](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/LFD)
+
+**[Face Detection: A Case Study]()
+
+**[Advanced Notes]()
