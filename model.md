@@ -23,4 +23,23 @@ neck provides three types of structures: [fpn](https://github.com/YonghaoHe/LFD-
 [simple neck](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/model/neck/simple_neck.py) is not really a 'neck', because it does not perform feature fusion. Only one conv is applied to each incoming feature map to align the number of output feature channels.
 
 ## head
-We implement two types of heads: [fcos head](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/model/head/fcos_head.py) and [lfd head](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/model/head/lfd_head.py). 
+We implement two types of heads: [fcos head](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/model/head/fcos_head.py) and [lfd head](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/blob/master/lfd/model/head/lfd_head.py). fcos head is easy to understand, so we omit the details.
+
+### lfd head
+lfd head is also easy to understand. It has two extra options: 1) `share_head_flag` determines whether to share head weights or not across all heads; 2) `merge_path_flag` determines whether to share weights or not for both classification path and regression path.
+
+## losses
+We list all losses supported in lfd
+
+### classification losses
+* BCE
+* Focal Loss
+* CE
+
+### regression losses
+* MSE
+* Smooth L1
+* IOU loss, GIOU loss, CIOU loss, DIOU loss
+
+## LFD
+To fully understand LFD, please move the LFD introduction [page].
