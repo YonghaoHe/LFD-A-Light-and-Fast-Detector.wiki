@@ -10,6 +10,6 @@
 
 **[LFD](https://github.com/YonghaoHe/LFD-A-Light-and-Fast-Detector/wiki/LFD)**
 
-**[Face Detection: A Case Study]()**
+**[Case Study: Face Detection]()**
 
 **[Advanced Notes]()**
