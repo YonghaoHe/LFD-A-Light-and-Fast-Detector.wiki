@@ -1,11 +1,34 @@
 # LFD
-In this page, we introduce the main features of LFD. Since LFD is an updated version of LFFD, we hightly recommend you to read the [LFFD paper](https://arxiv.org/abs/1904.10633) first. 
+In this page, we introduce the main features of LFD. Since LFD is an updated version of LFFD, we hightly recommend you to read the [LFFD paper](https://arxiv.org/abs/1904.10633) first for understanding the core ideas. 
 
 By defualt, you are supposed to know the basic ideas of LFFD.
 
-## Receptive Field and Effective Receptive Field
+## What is behind the Receptive Field (RF) and Effective Receptive Field (ERF)
+RF and ERF are important concepts in CNN. They are controlled by the depth and width of the network. The details of RF and ERF are not discussed here. You can easily find out much information by searching in Google.
+
+We want to deliver the following main idea:
+* The main responsibility of backbones is to provide multiple feature maps that have different RF sizes and RF strides
+* The backbones should be carefully designed to balance the trade-off of accuracy and speed
+
+If you want to design your own network, you can remember the following two simple rules:
+1. higher accuracy ---- let the first feature map for head has the RF stride of 4. This will result in better feature representations, especially for small objects.
+2. faster speed ---- let the first feature map for head has the RF stride of 8. This will rapidly decrease the resolution of feature map, thus greatly reduce the amount of computations.
 
 ## FCN-style vs FPN-style
+We briefly discuss the overall structures of networks for object detection. In our view, the structures can be divided into two categories: 
+FCN-style and FPN-style. The following figure shows the typical structures of the two kinds:
+
+[place holder]()
+
+**FCN-style**: directly use feature maps from backbones as the inputs of heads, like SSD and LFFD
+**FPN-style**: use feature maps from backbones to perform feature fusion, heads accept the feature maps after fusion as inputs
+
+Which style to choose ? 
+
+**FCN-style**
+
+1. the mean length ratio of longer side and shorter side of objects is small, say less than 3. This means that the objects are nearly 'square'. For WIDERFACE and TT100K, we use FCN-style structures.
+2. 
 
 ## Head Sharing
 
