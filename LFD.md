@@ -21,14 +21,18 @@ FCN-style and FPN-style. The following figure shows the typical structures of th
 [place holder]()
 
 **FCN-style**: directly use feature maps from backbones as the inputs of heads, like SSD and LFFD
-**FPN-style**: use feature maps from backbones to perform feature fusion, heads accept the feature maps after fusion as inputs
+**FPN-style**: use feature maps from backbones to perform feature fusion, heads accept the feature maps after fusion as inputs, like RetinaNet and FCOS
 
 Which style to choose ? 
 
 **FCN-style**
 
 1. the mean length ratio of longer side and shorter side of objects is small, say less than 3. This means that the objects are nearly 'square'. For WIDERFACE and TT100K, we use FCN-style structures.
-2. 
+2. FCN-style is memory-friendly and runs faster.
+
+**FPN-style**
+
+1. 
 
 ## Head Sharing
 
