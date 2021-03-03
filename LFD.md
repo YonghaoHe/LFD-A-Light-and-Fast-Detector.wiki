@@ -65,4 +65,6 @@ In shorter side strategy, each head only knows the lower bound of bboxes assigne
 
 
 ## Which Losses to Choose
+For regression loss, we tried MSE, Smooth L1 and IOULoss. We find that IOULoss performs better, so you can use IOULoss as your default regression loss. 
 
+For classification loss, we tried CE and FocalLoss. On WIDERFACE, FocalLoss is slightly better than CE, but on TT100K, CE is better. If you have enough machines, you can try the both and pick up the better one.
