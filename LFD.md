@@ -41,14 +41,28 @@ In real-world applications, designing an appropriate network should take more th
 ## Head Sharing
 Head sharing means that all heads share the same set of weights. It exists in RetinaNet and FCOS and seems become a standard choice. However, authors did not really give some reliable explanations.
 
-In the previous work LFFD, we do not share weights among heads. In LFD, we definitely choose head sharing in all structures. We present the reasons below:
+In the previous work LFFD, we do not share weights among heads. In LFD, we definitely recommend you to use head sharing in all structures. We present the reasons below:
 * why head sharing is possible ?
 
+Let's take a look at the feature maps that are inputs of heads. These feature maps are semantical 'isomorphism'. Semantical 'isomorphism' is created by ourselves, and it means that inner semantical structures of the maps are analogical although they have different semantic levels. From another view, the objects belong to the same category share similar structures. I do not know if you can fully understand, in the future, we may give more explanations.
+
+* what are the benefits of head sharing ?
+
+1. solve the sample imbalance for all heads. In LFFD, we have to design proper samplers to feed enough objects with varying scales into each head, or the weights are not well updated. But with head sharing, such problem completely disappears. No matter which head the object is assigned to, the shared weights are effectively updated. In our view, this benefit is the most important.
+In our practice, the models with head sharing have better performance than those without head sharing.
+2. less weights (everyone knows this), but the amount of  computations remains
 
 
 ## BBoxes Assignment across Heads
+For one-stage anchor-free detectors, how to assign bboxes (objects) to each head is important. In FCOS, the max distance between the point (RF center) and bbox's four sides determines the target head. In LFD, we provide two simple choices: longer side or shorter side of the bbox. 
 
-## Precision and Speed Trade-off
+* longer side
+
+In longer side strategy, each head clearly knows the upper bound of bboxes assigned to it. When you choose FCN-style structure, we recommend you to adopt this stategy.
+
+* shorter side
+In shorter side strategy, each head only knows the lower bound of bboxes assigned to it, and the upper bound is uncertain. Thus, the head needs higher level features to enhance the representation. So this strategy is always combined with FPN-style structures.
+
 
 ## Which Losses to Choose
 
