@@ -27,12 +27,16 @@ Which style to choose ?
 
 **FCN-style**
 
-1. the mean length ratio of longer side and shorter side of objects is small, say less than 3. This means that the objects are nearly 'square'. For WIDERFACE and TT100K, we use FCN-style structures.
+1. the mean ratio of longer side and shorter side of objects is small, say less than 3. This means that the objects are nearly 'square'. For WIDERFACE and TT100K, we use FCN-style structures.
 2. FCN-style is memory-friendly and runs faster.
 
 **FPN-style**
 
-1. 
+1. the mean length ratio of longer side and shorter side of objects is relatively large, say greater than 3. This means that the objects may be 'narrow'.
+2. FPN-style may result in better feature representation. However, FPN-style costs more memory and runs slower compared to FCN-style.
+
+Generally speaking, try to use FCN-style first, so that you can feel and enjoy the advantages of LFD, espacially for edge devices. 
+In real-world applications, designing an appropriate network should take more things into considerations and it is empirical. We will add more real cases to let you master the essential.
 
 ## Head Sharing
 
