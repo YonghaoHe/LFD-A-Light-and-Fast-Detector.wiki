@@ -39,6 +39,12 @@ Generally speaking, try to use FCN-style first, so that you can feel and enjoy t
 In real-world applications, designing an appropriate network should take more things into considerations and it is empirical. We will add more real cases to let you master the essential.
 
 ## Head Sharing
+Head sharing means that all heads share the same set of weights. It exists in RetinaNet and FCOS and seems become a standard choice. However, authors did not really give some reliable explanations.
+
+In the previous work LFFD, we do not share weights among heads. In LFD, we definitely choose head sharing in all structures. We present the reasons below:
+* why head sharing is possible ?
+
+
 
 ## BBoxes Assignment across Heads
 
