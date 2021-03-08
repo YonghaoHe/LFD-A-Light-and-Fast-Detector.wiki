@@ -1,6 +1,6 @@
 # Framework
 
-We design a new framework to support LFD implementation. In this page, we make an overall description of our framework and present some key design ideas. This implementation obsorbs some excellent ideas from [mmdetection](https://github.com/open-mmlab/mmdetection), thanks again.
+We design a new framework to support LFD implementation. In this page, we make an overall description of our framework and present some key design ideas. This implementation obsorbs some excellent ideas from [mmdetection](https://github.com/open-mmlab/mmdetection).
 
 In the beginning, the workflow is given below:
 
@@ -10,7 +10,7 @@ As we can see, the framework is raughly divided into three parts: data pipeline,
 
 Data pipeline provides functionalities for packing dataset, samplers, augmentation and data loader.
 
-Training part is mainly about configuring settings, especially model setting and running setting.
+Training part is mainly about configuring settings, especially model setting and training setting.
 
 Deploy supports onnx conversion and third-part Lib inference.
 
