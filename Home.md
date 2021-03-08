@@ -15,7 +15,6 @@ In this wiki, we deliver the following main content:
 * framework design
 * details of LFD
 * how to apply LFD to practical applications
-* take-home messages for designing an One-Stage Anchor-Free detector
 
 ***
 
