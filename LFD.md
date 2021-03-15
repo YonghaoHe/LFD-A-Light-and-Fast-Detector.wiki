@@ -18,7 +18,7 @@ If you want to design your own network, you can remember the following two simpl
 We briefly discuss the overall structures of networks for object detection. In our view, the structures can be divided into two categories: 
 FCN-style and FPN-style. The following figure shows the typical structures of the two kinds:
 
-[place holder]()
+![FCN-style vs FPN-style](https://github.com/YonghaoHe/wiki-images/blob/main/LFD-wiki/FCN-FPN-Style.jpg)
 
 **FCN-style**: directly use feature maps from backbones as the inputs of heads, like SSD and LFFD
 **FPN-style**: use feature maps from backbones to perform feature fusion, heads accept the feature maps after fusion as inputs, like RetinaNet and FCOS
