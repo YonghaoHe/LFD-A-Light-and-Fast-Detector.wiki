@@ -35,5 +35,7 @@ In LFD, there is a parameter `gray_range_factors` to control gray ranges for eac
 Model Version|Easy Set|Medium Set|Hard Set
 ------|--------|----------|--------
 **WIDERFACE-XS**|0.866 |0.877 |0.839
-**WIDERFACE-XS-w/o-GrayRange**|0.- |0.- |0.-
+**WIDERFACE-XS-w/o-GrayRange**|0.843 |0.860 |0.834
+
+
 
