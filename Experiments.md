@@ -37,5 +37,7 @@ Model Version|Easy Set|Medium Set|Hard Set
 **WIDERFACE-XS**|0.866 |0.877 |0.839
 **WIDERFACE-XS-w/o-GrayRange**|0.843 |0.860 |0.834
 
+We can observe that the performance is evidently improved with gray ranges. But in this case, we only tried `gray_range_factors=(0.9, 1.1)`, maybe other settings, say `gray_range_factors=(0.8, 1.2)`, can result in better performance, so you can tune this in your own tasks.
 
+**Using gray ranges is strongly recommended!**
 
