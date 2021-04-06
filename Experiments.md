@@ -41,3 +41,5 @@ We can observe that the performance is evidently improved with gray ranges. But 
 
 **Using gray ranges is strongly recommended!**
 
+## FCN-style vs FPN-style (2021.04.01)
+TBD
