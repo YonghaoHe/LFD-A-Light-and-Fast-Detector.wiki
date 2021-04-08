@@ -42,4 +42,16 @@ We can observe that the performance is evidently improved with gray ranges. But 
 **Using gray ranges is strongly recommended!**
 
 ## FCN-style vs FPN-style (2021.04.01)
-TBD
+The neck of the original LFD is `SimpleNeck`. `FPN` is well known due to its feature fusion for improving performance. In this experiment, we use `FPN` in LFD instead of `SimpleNeck`.
+
+
+* Dataset: WIDERFACE
+* Model: XS (`SimpleNeck`) and XS-FPN (`FPN`)
+> other settings are the same
+
+Model Version|Easy Set|Medium Set|Hard Set
+------|--------|----------|--------
+**WIDERFACE-XS**|0.866 |0.877 |0.839
+**WIDERFACE-XS-FPN**|0.865 |0.879 |0.839
+
+FPN-style structure does not evidently outperform FCN-style structure. But FPN-style will comsume more memory and have a higher inference latency. So FPN may be not necessary in LFD for face detection.
