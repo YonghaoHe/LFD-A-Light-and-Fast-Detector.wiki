@@ -55,3 +55,17 @@ Model Version|Easy Set|Medium Set|Hard Set
 **WIDERFACE-XS-FPN**|0.865 |0.879 |0.839
 
 FPN-style structure does not evidently outperform FCN-style structure. But FPN-style will comsume more memory and have a higher inference latency. So FPN may be not necessary in LFD for face detection.
+
+## Head path merge vs Head path not merge (2021.06.25)
+As we know, there are two paths in LFD head ---- classification path and regression path. The option of merge_path_flag is always True in previous experiments. Here, we conduct extra experiments to explore this option.
+
+* Dataset: WIDERFACE
+* Model: XS (`merge_path_flag:True`) and XS-no-merge (`merge_path_flag:False`)
+> other settings are the same
+
+Model Version|Easy Set|Medium Set|Hard Set
+------|--------|----------|--------
+**WIDERFACE-XS**|0.866 |0.877 |0.839
+**WIDERFACE-XS-no-merge**|0.864 |0.878 |0.840
+
+Evident improvement can not be observed by setting merge_path_flag to False.
